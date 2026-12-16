@@ -10,7 +10,7 @@
 
 **Backend & Базы данных:**
 
-![](https://skillicons.dev/icons?i=py,fastapi,django,githubactions,nginx,postgres,sqlite,redis,rabbitmq)
+![](https://skillicons.dev/icons?i=golang,py,fastapi,django,githubactions,nginx,postgres,sqlite,redis,rabbitmq)
 
 **Инфраструктура & Автоматизация:**
 
