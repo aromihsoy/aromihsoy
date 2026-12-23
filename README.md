@@ -17,8 +17,10 @@
 <br>
 
 <div align="center">
-  
+
 [![Telegram](https://img.shields.io/badge/Telegram-@yosoraaaii-26A5E4?logo=telegram&logoColor=white)](https://t.me/yosoraaaii)
+[![Email](https://img.shields.io/badge/Email-Contact- D14836?logo=gmail&logoColor=white)](mailto:simonovvp1@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-Message-5865F2?logo=discord&logoColor=white)](https://discord.com/users/aromihsoy)
 
 </div>
 
