@@ -9,7 +9,9 @@
 - 🌱 I believe we grow by staying curious and asking better questions.
 
 <div align="center">
+  
 [![Telegram](https://img.shields.io/badge/Telegram-@yosoraaaii-26A5E4?logo=telegram&logoColor=white)](https://t.me/yosoraaaii)
+
 </div>
 
 **IDE:**
