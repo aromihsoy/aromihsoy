@@ -2,7 +2,7 @@
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" />
 </h1>
 
-
+👋 Hi! I’m currently focusing on Go 🐹 and learning by building small tools and projects 🛠️. I used to work with Python 🐍, but these days I’m mostly exploring Go 🚀.
 
 **IDE:**
 
