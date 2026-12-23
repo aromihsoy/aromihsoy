@@ -3,7 +3,7 @@
 </h1>
 
 <div align="center">
-  <img src="[ССЫЛКА_НА_КАРТИНКУ](https://ru.pinterest.com/pin/1151162354741840887/)" width="300" alt="Описание картинки">
+  <img src="bun.jpg" width="300" alt="Image">
 </div>
 
 👋 Hi! I’m currently focusing on Go 🐹 and learning by building small tools and projects 🛠️. I’ve also worked with PHP on the backend 🐘 and Flutter for app development 📱. I used to work with Python 🐍, but these days I’m mostly exploring Go 🚀.
