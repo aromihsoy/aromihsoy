@@ -3,7 +3,7 @@
 </h1>
 
 <div align="center">
-  <img src="bun.jpg" width="800" alt="Image">
+  <img src="bun.jpg" width="1000" alt="Image">
 </div>
 
 👋 Hi! I’m currently focusing on Go 🐹 and learning by building small tools and projects 🛠️. I’ve also worked with PHP on the backend 🐘 and Flutter for app development 📱. I used to work with Python 🐍, but these days I’m mostly exploring Go 🚀.
