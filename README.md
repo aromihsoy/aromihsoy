@@ -24,7 +24,7 @@
 
 **IDE:**
 
-![](https://skillicons.dev/icons?i=vscode,pycharm)
+![](https://skillicons.dev/icons?i=vscode)
 
 **Backend & Databases:**
 
