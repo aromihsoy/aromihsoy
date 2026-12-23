@@ -4,6 +4,8 @@
 
 👋 Hi! I’m currently focusing on Go 🐹 and learning by building small tools and projects 🛠️. I used to work with Python 🐍, but these days I’m mostly exploring Go 🚀.
 
+[![Telegram](https://img.shields.io/badge/Telegram-@yosoraaaii-26A5E4?logo=telegram&logoColor=white)](https://t.me/yosoraaaii)
+
 **IDE:**
 
 ![](https://skillicons.dev/icons?i=vscode,pycharm)
