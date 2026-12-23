@@ -2,6 +2,10 @@
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" />
 </h1>
 
+<div align="center">
+  <img src="[ССЫЛКА_НА_КАРТИНКУ](https://ru.pinterest.com/pin/1151162354741840887/)" width="300" alt="Описание картинки">
+</div>
+
 👋 Hi! I’m currently focusing on Go 🐹 and learning by building small tools and projects 🛠️. I’ve also worked with PHP on the backend 🐘 and Flutter for app development 📱. I used to work with Python 🐍, but these days I’m mostly exploring Go 🚀.
 
 - 🧩 I enjoy designing software architecture, working with data, and building APIs.
