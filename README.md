@@ -8,21 +8,21 @@
 
 ![](https://skillicons.dev/icons?i=vscode,pycharm)
 
-**Backend & Базы данных:**
+**Backend & Databases:**
 
 ![](https://skillicons.dev/icons?i=golang,py,fastapi,django,githubactions,nginx,postgres,sqlite,redis,rabbitmq)
 
-**Инфраструктура & Автоматизация:**
+**Infrastructure & Automation:**
 
 ![](https://skillicons.dev/icons?i=docker,powershell,git)
 
-**Тестирование & API:**
+**Testing & API:**
 
 ![](https://skillicons.dev/icons?i=postman)
 
 
 
-### 📈 Статистика GitHub:
+### 📈 GitHub Stats:
 ---
 
 <div align="center">
