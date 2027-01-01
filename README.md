@@ -24,19 +24,12 @@
 
 </div>
 
-**IDE:**
 
 ![](https://skillicons.dev/icons?i=vscode)
 
-**Backend & Databases:**
-
 ![](https://skillicons.dev/icons?i=golang,py,fastapi,django,githubactions,nginx,postgres,sqlite,redis,rabbitmq)
 
-**Infrastructure & Automation:**
-
 ![](https://skillicons.dev/icons?i=docker,powershell,git)
-
-**Testing & API:**
 
 ![](https://skillicons.dev/icons?i=postman)
 
